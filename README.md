@@ -1,6 +1,6 @@
 Sample Usage:
 
 ```
-$ cd Day06
+$ cd 2026/Day06
 $ python part2.py
 ```
