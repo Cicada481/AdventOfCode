@@ -82,7 +82,7 @@ with open("input.txt", "r", encoding="utf-8") as f:
         [[0, 1], [1, 0]],
         [[0, 1], [-1, 0]],
         [[0, -1], [1, 0]],
-        [[0, 1], [-1, 0]]
+        [[0, -1], [-1, 0]]
     ]
 
     def multiply(matrix, vector):
